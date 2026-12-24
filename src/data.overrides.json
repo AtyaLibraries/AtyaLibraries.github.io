@@ -1,14 +1,4 @@
 {
-  "categories": [
-    { "key": "all", "label": "All" },
-    { "key": "Foundation", "label": "Foundation" },
-    { "key": "Diagnostics", "label": "Diagnostics" },
-    { "key": "Errors", "label": "Errors" },
-    { "key": "Web", "label": "Web" },
-    { "key": "Application", "label": "Application" },
-    { "key": "Governance", "label": "Governance" },
-    { "key": "Tooling", "label": "Tooling" }
-  ],
   "packages": {
     "Atya.Foundation.Abstractions": { "category": "Foundation", "type": "library", "description": "Common abstractions shared across the Atya foundation packages." },
     "Atya.Foundation.Guards": { "category": "Foundation", "type": "library", "description": "Lightweight, allocation-friendly guard clauses for argument validation." },
@@ -27,6 +17,7 @@
     "Atya.Application.Mediator": { "category": "Application", "type": "library", "description": "Source-generated, reflection-free mediator contracts and dispatch for Result-returning handlers." },
     "Atya.Governance.CodeQuality": { "category": "Governance", "type": "library", "description": "Centralized StyleCop and .NET analyzer configuration for Atya repositories." },
     "Atya.Governance.Testing": { "category": "Governance", "type": "library", "description": "Small, focused test-only helpers for Atya packages and applications." },
+    "Atya.Templates.UiAutomation": { "category": "Tooling", "type": "template", "description": "Playwright + xUnit v3 UI-automation solution template with scenario lifecycle, user leasing and capture policies." },
     "Atya.Templates.NuGetPackage": { "category": "Tooling", "type": "template", "description": "Production-ready .NET 10 NuGet package starter template." }
   }
 }

@@ -10,8 +10,16 @@ export const CATEGORIES = [
     "label": "All"
   },
   {
-    "key": "Foundation",
-    "label": "Foundation"
+    "key": "Application",
+    "label": "Application"
+  },
+  {
+    "key": "Build",
+    "label": "Build"
+  },
+  {
+    "key": "Data",
+    "label": "Data"
   },
   {
     "key": "Diagnostics",
@@ -22,162 +30,318 @@ export const CATEGORIES = [
     "label": "Errors"
   },
   {
-    "key": "Web",
-    "label": "Web"
-  },
-  {
-    "key": "Application",
-    "label": "Application"
+    "key": "Foundation",
+    "label": "Foundation"
   },
   {
     "key": "Governance",
     "label": "Governance"
   },
   {
+    "key": "Hosting",
+    "label": "Hosting"
+  },
+  {
+    "key": "Http",
+    "label": "Http"
+  },
+  {
+    "key": "Messaging",
+    "label": "Messaging"
+  },
+  {
     "key": "Tooling",
     "label": "Tooling"
+  },
+  {
+    "key": "Web",
+    "label": "Web"
   }
 ]
 
 export const PACKAGES = [
   {
-    "id": "Atya.Application.Mediator",
-    "repo": "Mediator",
+    "id": "Atya.Application.Idempotency",
+    "repo": "Atya",
+    "path": "packages/Application/Idempotency",
     "category": "Application",
     "type": "library",
-    "description": "Source-generated, reflection-free mediator contracts and dispatch for Result-returning handlers."
+    "description": "Idempotency primitives for safely handling repeated application operations.",
+    "version": "2.0.0"
+  },
+  {
+    "id": "Atya.Application.Idempotency.PostgreSql",
+    "repo": "Atya",
+    "path": "packages/Application/Idempotency.PostgreSql",
+    "category": "Application",
+    "type": "library",
+    "description": "PostgreSQL store for Atya idempotency keys over ADO.NET DbDataSource, with no ORM dependency.",
+    "version": "1.0.0"
+  },
+  {
+    "id": "Atya.Application.Mediator",
+    "repo": "Atya",
+    "path": "packages/Application/Mediator",
+    "category": "Application",
+    "type": "library",
+    "description": "Source-generated, reflection-free mediator contracts and dispatch for Result-returning handlers.",
+    "version": "2.1.0"
+  },
+  {
+    "id": "Atya.Build.Sdk",
+    "repo": "Atya",
+    "path": "packages/Build/Atya.Build.Sdk",
+    "category": "Build",
+    "type": "sdk",
+    "description": "Shared MSBuild SDK for Atya build, packaging, SourceLink, MinVer, naming, and metadata defaults.",
+    "version": "1.5.6"
+  },
+  {
+    "id": "Atya.Data.Pagination",
+    "repo": "Atya",
+    "path": "packages/Data/Pagination",
+    "category": "Data",
+    "type": "library",
+    "description": "ORM-agnostic paging primitives and paged result shapes for .NET services.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Diagnostics.Logging",
-    "repo": "Logging",
+    "repo": "Atya",
+    "path": "packages/Diagnostics/Logging",
     "category": "Diagnostics",
     "type": "library",
-    "description": "Logging abstractions and dependency-injection helpers for Atya diagnostics."
+    "description": "Logging abstractions and dependency-injection helpers for Atya diagnostics.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Diagnostics.Metrics",
-    "repo": "Metrics",
+    "repo": "Atya",
+    "path": "packages/Diagnostics/Metrics",
     "category": "Diagnostics",
     "type": "library",
-    "description": "Metrics abstractions and dependency-injection helpers for Atya diagnostics."
+    "description": "Metrics abstractions and dependency-injection helpers for Atya diagnostics.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Diagnostics.Observation",
-    "repo": "Observation",
+    "repo": "Atya",
+    "path": "packages/Diagnostics/Observation",
     "category": "Diagnostics",
     "type": "library",
-    "description": "Unified observation helpers that compose logging, metrics, and tracing."
+    "description": "Unified observation helpers that compose logging, metrics, and tracing.",
+    "version": "1.0.3"
   },
   {
     "id": "Atya.Diagnostics.OpenTelemetry",
-    "repo": "OpenTelemetry",
+    "repo": "Atya",
+    "path": "packages/Diagnostics/OpenTelemetry",
     "category": "Diagnostics",
     "type": "library",
-    "description": "OpenTelemetry configuration and instrumentation helpers for .NET services."
+    "description": "OpenTelemetry configuration and instrumentation helpers for .NET services.",
+    "version": "2.2.0"
   },
   {
     "id": "Atya.Diagnostics.Tracing",
-    "repo": "Tracing",
+    "repo": "Atya",
+    "path": "packages/Diagnostics/Tracing",
     "category": "Diagnostics",
     "type": "library",
-    "description": "Tracing abstractions and dependency-injection helpers for Atya diagnostics."
+    "description": "Tracing abstractions and dependency-injection helpers for Atya diagnostics.",
+    "version": "1.2.0"
   },
   {
     "id": "Atya.Errors.Exceptions",
-    "repo": "Exceptions",
+    "repo": "Atya",
+    "path": "packages/Errors/Exceptions",
     "category": "Errors",
     "type": "library",
-    "description": "Exception types and helpers for consistent error handling."
+    "description": "Exception types and helpers for consistent error handling.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Errors.ProblemDetails",
-    "repo": "ProblemDetails",
+    "repo": "Atya",
+    "path": "packages/Errors/ProblemDetails",
     "category": "Errors",
     "type": "library",
-    "description": "RFC 7807 Problem Details helpers for ASP.NET Core services."
+    "description": "RFC 7807 Problem Details helpers for ASP.NET Core services.",
+    "version": "2.1.0"
   },
   {
     "id": "Atya.Errors.Validation",
-    "repo": "Validation",
+    "repo": "Atya",
+    "path": "packages/Errors/Validation",
     "category": "Errors",
     "type": "library",
-    "description": "Validation primitives and error helpers for the Atya error layer."
+    "description": "Validation primitives and error helpers for the Atya error layer.",
+    "version": "1.2.0"
   },
   {
     "id": "Atya.Foundation.Abstractions",
-    "repo": "Abstractions",
+    "repo": "Atya",
+    "path": "packages/Foundation/Abstractions",
     "category": "Foundation",
     "type": "library",
-    "description": "Common abstractions shared across the Atya foundation packages."
+    "description": "Common abstractions shared across the Atya foundation packages.",
+    "version": "1.0.4"
   },
   {
     "id": "Atya.Foundation.Guards",
-    "repo": "Guards",
+    "repo": "Atya",
+    "path": "packages/Foundation/Guards",
     "category": "Foundation",
     "type": "library",
-    "description": "Lightweight, allocation-friendly guard clauses for argument validation."
+    "description": "Lightweight, allocation-friendly guard clauses for argument validation.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Foundation.Primitives",
-    "repo": "Primitives",
+    "repo": "Atya",
+    "path": "packages/Foundation/Primitives",
     "category": "Foundation",
     "type": "library",
-    "description": "Primitive types and value objects for the Atya foundation layer."
+    "description": "Primitive types and value objects for the Atya foundation layer.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Foundation.Results",
-    "repo": "Results",
+    "repo": "Atya",
+    "path": "packages/Foundation/Results",
     "category": "Foundation",
     "type": "library",
-    "description": "Result and Error primitives for expected, recoverable outcomes in Atya libraries."
+    "description": "Result and Error primitives for expected, recoverable outcomes in Atya libraries.",
+    "version": "1.3.0"
   },
   {
     "id": "Atya.Foundation.Serialization",
-    "repo": "Serialization",
+    "repo": "Atya",
+    "path": "packages/Foundation/Serialization",
     "category": "Foundation",
     "type": "library",
-    "description": "Serialization abstractions and helpers for the Atya foundation layer."
-  },
-  {
-    "id": "Atya.Foundation.Time",
-    "repo": "Time",
-    "category": "Foundation",
-    "type": "library",
-    "description": "Time and clock abstractions for testable, deterministic time handling."
+    "description": "Serialization abstractions and helpers for the Atya foundation layer.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Governance.CodeQuality",
-    "repo": "CodeQuality",
+    "repo": "Atya",
+    "path": "packages/Governance/CodeQuality",
     "category": "Governance",
     "type": "library",
-    "description": "Centralized StyleCop and .NET analyzer configuration for Atya repositories."
+    "description": "Centralized StyleCop and .NET analyzer configuration for Atya repositories.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Governance.Testing",
-    "repo": "Testing",
+    "repo": "Atya",
+    "path": "packages/Governance/Testing",
     "category": "Governance",
     "type": "library",
-    "description": "Small, focused test-only helpers for Atya packages and applications."
+    "description": "Small, focused test-only helpers for Atya packages and applications.",
+    "version": "1.3.0"
+  },
+  {
+    "id": "Atya.Hosting.BackgroundServices",
+    "repo": "Atya",
+    "path": "packages/Hosting/BackgroundServices",
+    "category": "Hosting",
+    "type": "library",
+    "description": "Hosted service execution helpers for production .NET workers.",
+    "version": "2.0.0"
+  },
+  {
+    "id": "Atya.Http.Client",
+    "repo": "Atya",
+    "path": "packages/Http/Client",
+    "category": "Http",
+    "type": "library",
+    "description": "Typed HttpClient helpers that return Atya Result values, map RFC 9457 problem responses, and propagate correlation.",
+    "version": "2.1.0"
+  },
+  {
+    "id": "Atya.Messaging.Abstractions",
+    "repo": "Atya",
+    "path": "packages/Messaging/Abstractions",
+    "category": "Messaging",
+    "type": "library",
+    "description": "Transport-agnostic messaging contracts for publishers, consumers, and envelopes in Atya services.",
+    "version": "1.1.0"
+  },
+  {
+    "id": "Atya.Messaging.InMemory",
+    "repo": "Atya",
+    "path": "packages/Messaging/InMemory",
+    "category": "Messaging",
+    "type": "library",
+    "description": "In-memory messaging transport for tests, local development, and contract validation in Atya services.",
+    "version": "1.1.0"
+  },
+  {
+    "id": "Atya.Messaging.Outbox",
+    "repo": "Atya",
+    "path": "packages/Messaging/Outbox",
+    "category": "Messaging",
+    "type": "library",
+    "description": "Transactional outbox store and relay primitives for reliable Atya messaging.",
+    "version": "2.0.0"
+  },
+  {
+    "id": "Atya.Messaging.Outbox.PostgreSql",
+    "repo": "Atya",
+    "path": "packages/Messaging/Outbox.PostgreSql",
+    "category": "Messaging",
+    "type": "library",
+    "description": "PostgreSQL store for the Atya transactional outbox over ADO.NET DbDataSource, with no ORM dependency.",
+    "version": "1.0.0"
   },
   {
     "id": "Atya.Templates.NuGetPackage",
     "repo": "Atya.Templates.NuGetPackage",
     "category": "Tooling",
     "type": "template",
-    "description": "Production-ready .NET 10 NuGet package starter template."
+    "description": "Production-ready .NET 10 NuGet package starter template.",
+    "version": "1.4.2"
+  },
+  {
+    "id": "Atya.Templates.UiAutomation",
+    "repo": "Atya.Templates.UiAutomation",
+    "category": "Tooling",
+    "type": "template",
+    "description": "Playwright + xUnit v3 UI-automation solution template with scenario lifecycle, user leasing and capture policies.",
+    "version": "1.1.0"
+  },
+  {
+    "id": "Atya.Tooling.Cli",
+    "repo": "Atya",
+    "path": "packages/Tooling/Cli",
+    "category": "Tooling",
+    "type": "library",
+    "description": "A read-only maintainer CLI for validating Atya package repositories and release state.",
+    "version": "0.3.0"
+  },
+  {
+    "id": "Atya.Web.HealthChecks",
+    "repo": "Atya",
+    "path": "packages/Web/HealthChecks",
+    "category": "Web",
+    "type": "library",
+    "description": "Opinionated ASP.NET Core health check registration and response helpers for Atya services.",
+    "version": "1.1.0"
   },
   {
     "id": "Atya.Web.Middleware",
-    "repo": "Middleware",
+    "repo": "Atya",
+    "path": "packages/Web/Middleware",
     "category": "Web",
     "type": "library",
-    "description": "ASP.NET Core middleware for exception and Result mapping, ProblemDetails, and correlation IDs."
+    "description": "ASP.NET Core middleware for exception and Result mapping, ProblemDetails, and correlation IDs.",
+    "version": "2.0.0"
   }
 ]
 
 export function installCommand(pkg) {
   if (pkg.type === 'template') return `dotnet new install ${pkg.id}`
-  if (pkg.type === 'sdk') return `// global.json\n"msbuild-sdks": { "${pkg.id}": "*" }`
+  if (pkg.type === 'sdk') return `// global.json\n"msbuild-sdks": { "${pkg.id}": "${pkg.version}" }`
   return `dotnet add package ${pkg.id}`
 }
 
@@ -186,5 +350,7 @@ export function nugetUrl(pkg) {
 }
 
 export function githubUrl(pkg) {
-  return `https://github.com/${ORG}/${pkg.repo}`
+  return pkg.path
+    ? `https://github.com/${ORG}/${pkg.repo}/tree/main/${pkg.path}`
+    : `https://github.com/${ORG}/${pkg.repo}`
 }

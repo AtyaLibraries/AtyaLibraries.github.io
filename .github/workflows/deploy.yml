@@ -3,6 +3,10 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [main]
+  # The catalog is generated from the monorepo and nuget.org at build time, so a scheduled build keeps the site
+  # current after every release without any cross-repository credential. Daily is the freshness bound.
+  schedule:
+    - cron: '17 5 * * *'
   workflow_dispatch:
 
 permissions:
